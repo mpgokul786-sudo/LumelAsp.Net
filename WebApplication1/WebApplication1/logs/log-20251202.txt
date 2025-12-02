@@ -1,0 +1,40 @@
+2025-12-02 23:06:53.357 +05:30 [INF] Now listening on: http://localhost:5288
+2025-12-02 23:06:53.501 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-02 23:06:53.502 +05:30 [INF] Hosting environment: Development
+2025-12-02 23:06:53.502 +05:30 [INF] Content root path: C:\Users\gokul\source\repos\WebApplication1\WebApplication1
+2025-12-02 23:06:54.291 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/swagger - null null
+2025-12-02 23:06:54.501 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/swagger - 301 0 null 193.7377ms
+2025-12-02 23:06:54.503 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/swagger/index.html - null null
+2025-12-02 23:06:54.587 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/swagger/swagger-ui.css - null null
+2025-12-02 23:06:54.587 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/swagger/index.html - 200 null text/html;charset=utf-8 84.1141ms
+2025-12-02 23:06:54.591 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/swagger/swagger-ui-bundle.js - null null
+2025-12-02 23:06:54.591 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/swagger/swagger-ui-standalone-preset.js - null null
+2025-12-02 23:06:54.601 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/_vs/browserLink - null null
+2025-12-02 23:06:54.602 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-02 23:06:54.606 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/_framework/aspnetcore-browser-refresh.js - 200 16515 application/javascript; charset=utf-8 4.8821ms
+2025-12-02 23:06:54.642 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2025-12-02 23:06:54.643 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2025-12-02 23:06:54.650 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/swagger/swagger-ui.css - 200 152034 text/css 62.7283ms
+2025-12-02 23:06:54.655 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 64.117ms
+2025-12-02 23:06:54.744 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2025-12-02 23:06:54.746 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 155.1677ms
+2025-12-02 23:06:54.876 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/_vs/browserLink - 200 null text/javascript; charset=UTF-8 275.4893ms
+2025-12-02 23:06:55.121 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/swagger/v1/swagger.json - null null
+2025-12-02 23:06:55.138 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Failed to generate Operation for action - WebApplication1.Controllers.RefreshController.RefreshData (WebApplication1). See inner exception
+ ---> Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Error reading parameter(s) for action WebApplication1.Controllers.RefreshController.RefreshData (WebApplication1) as [FromForm] attribute used with IFormFile. Please refer to https://github.com/domaindrivendev/Swashbuckle.AspNetCore#handle-forms-and-file-uploads for more information
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateParameters(ApiDescription apiDescription, SchemaRepository schemaRespository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperation(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   --- End of inner exception stack trace ---
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperation(ApiDescription apiDescription, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperations(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePaths(IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerDocumentWithoutFilters(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-12-02 23:06:55.139 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5288/swagger/favicon-32x32.png - null null
+2025-12-02 23:06:55.140 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2025-12-02 23:06:55.140 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/swagger/favicon-32x32.png - 200 628 image/png 0.8128ms
+2025-12-02 23:06:55.197 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5288/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 75.9025ms
